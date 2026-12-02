@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BALZHAN GOLD — золото 585 на Kaspi</title>
+<meta name="description" content="Украшения Dani из золота 585: кольца, серьги, цепи, браслеты, комплекты. Покупка и рассрочка в Kaspi Магазине.">
+<meta property="og:title" content="BALZHAN GOLD — золото 585 на Kaspi">
+<meta property="og:description" content="Кольца, серьги, цепи, браслеты и комплекты из золота 585. Рассрочка Kaspi, доставка по всему Казахстану.">
+<meta name="theme-color" content="#5B1A24">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Onest:wght@400;500;600;700;800&display=swap&subset=cyrillic" rel="stylesheet">
+
+<style>
+/* «Витрина» в цветах рекламы Dani: бордовая шапка во всю ширину, белые карточки, золото и красная кнопка Kaspi. */
+:root {
+  color-scheme: only light;
+  --bg: #F6EEE3; --paper: #FFFFFF; --ink: #2A1216; --muted: #7A5D52; --line: #EADCCB;
+  --brand: #5B1A24; --brand-deep: #45121A; --on-brand: #F6ECDC; --on-brand-soft: rgba(246,236,220,.78);
+  --gold: #D9A948; --gold-ink: #3A1A10; --gold-soft: #F3E3BE;
+  --rose: #F4DCD6; --rose-ink: #6B2A2E;
+  --kaspi: #F14635; --kaspi-deep: #D93A2A; --on-kaspi: #FFFFFF;
+  --chip: #FFFFFF; --chip-on: #5B1A24; --chip-on-ink: #FFFFFF;
+  --r-card: 24px; --r-ctl: 16px;
+  --f-display: "Cormorant Garamond", Georgia, serif; --f-body: Onest, system-ui, sans-serif;
+  --shadow: 0 1px 2px rgba(42,18,22,.06), 0 8px 24px rgba(42,18,22,.08);
+  --spring: cubic-bezier(.34,1.4,.64,1);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { font: 400 16px/1.45 var(--f-body); color: var(--ink); background: var(--bg);
+  background-image: radial-gradient(rgba(91,26,36,.05) 1px, transparent 1.2px); background-size: 14px 14px; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+.wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+
+/* Шапка: бордо с тонкой штриховкой, лого и название изделия по центру */
+.top { background-color: var(--brand); color: var(--on-brand); padding: 18px 0 96px; text-align: center;
+  background-image: repeating-linear-gradient(135deg, rgba(255,255,255,.035) 0 1px, transparent 1px 9px),
+    radial-gradient(120% 90% at 50% 0%, #6E2430 0%, var(--brand) 60%, var(--brand-deep) 100%); }
+.logo { display: inline-block; font: 700 22px/1 var(--f-display); letter-spacing: .22em; color: var(--gold); text-decoration: none; padding-left: .22em; }
+.logo small { display: block; margin-top: 6px; font: 500 13px/1 var(--f-body); letter-spacing: .08em; color: var(--on-brand-soft); }
+.top h1 { margin: 26px auto 10px; max-width: 18ch; font: 700 36px/1.05 var(--f-display); letter-spacing: -.01em; text-wrap: balance; }
+.top .specs { color: var(--on-brand-soft); font-size: 16px; max-width: 34ch; margin: 0 auto; text-wrap: balance; }
+
+/* Изделие: фото + цена + кнопка, карточка заходит на шапку */
+.hero { display: grid; gap: 16px; margin-top: -76px; }
+.ph { position: relative; background: var(--paper); border-radius: var(--r-card); box-shadow: var(--shadow); overflow: hidden; }
+.gal { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; aspect-ratio: 4 / 5; }
+.gal::-webkit-scrollbar { display: none; }
+.gal img { flex: 0 0 100%; width: 100%; height: 100%; object-fit: cover; scroll-snap-align: center; }
+.dots { position: absolute; left: 0; right: 0; bottom: 12px; display: flex; justify-content: center; gap: 6px; }
+.dots i { width: 7px; height: 7px; border-radius: 50%; background: rgba(255,255,255,.7); box-shadow: 0 0 0 1px rgba(42,18,22,.15); }
+.dots i.on { background: var(--brand); width: 20px; border-radius: 4px; }
+.buy { background: var(--paper); border-radius: var(--r-card); box-shadow: var(--shadow); padding: 20px 16px 16px; display: grid; gap: 14px; }
+.price-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.price { font: 800 32px/1 var(--f-body); letter-spacing: -.02em; white-space: nowrap; }
+.tag { display: inline-flex; align-items: center; padding: 8px 12px; border-radius: 12px; background: var(--gold); color: var(--gold-ink); font: 700 15px/1 var(--f-body); white-space: nowrap; }
+.btn { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 58px; padding: 14px 20px; border: 0; border-radius: var(--r-ctl);
+  font: 700 18px/1.1 var(--f-body); text-decoration: none; cursor: pointer; transition: transform .12s ease, background-color .2s ease; }
+.btn:active { transform: scale(.98); }
+.btn-kaspi { background: var(--kaspi); color: var(--on-kaspi); width: 100%; }
+.btn-kaspi:hover { background: var(--kaspi-deep); }
+.perks { display: grid; gap: 10px; }
+.perk { display: flex; align-items: center; gap: 12px; font-size: 16px; line-height: 1.3; }
+.perk b { font-weight: 700; }
+.ico { flex: none; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; }
+.ico svg { width: 22px; height: 22px; }
+.ico.gold { background: var(--gold-soft); color: var(--gold-ink); }
+.ico.brand { background: var(--brand); color: var(--on-brand); }
+.ico.rose { background: var(--rose); color: var(--rose-ink); }
+
+/* Каталог */
+.more { padding: 40px 0 24px; }
+.more h2 { font: 700 32px/1.05 var(--f-display); text-align: center; }
+.more .sub { text-align: center; color: var(--muted); margin-top: 6px; }
+.chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 18px 16px 4px; margin: 0 -16px; }
+.chips::-webkit-scrollbar { display: none; }
+.chips button { flex: none; min-height: 42px; padding: 10px 16px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--chip);
+  color: var(--ink); font: 600 15px/1 var(--f-body); cursor: pointer; transition: background-color .2s ease, color .2s ease, border-color .2s ease; }
+.chips button[aria-pressed="true"] { background: var(--chip-on); color: var(--chip-on-ink); border-color: var(--chip-on); }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+.card { display: flex; flex-direction: column; background: var(--paper); border-radius: 20px; box-shadow: var(--shadow); overflow: hidden; text-decoration: none; padding-bottom: 14px;
+  transition: transform .2s var(--spring); }
+.card:active { transform: scale(.98); }
+.card[hidden] { display: none; }
+.card-ph { display: block; aspect-ratio: 4 / 5; background: var(--line); }
+.card-ph img { width: 100%; height: 100%; object-fit: cover; }
+.card-name { padding: 12px 12px 0; font: 600 16px/1.25 var(--f-body); }
+.card-spec { padding: 4px 12px 0; color: var(--muted); font-size: 13px; line-height: 1.3; }
+.card-price { padding: 8px 12px 0; margin-top: auto; font: 800 17px/1 var(--f-body); white-space: nowrap; }
+
+footer { padding: 24px 0 120px; text-align: center; color: var(--muted); font-size: 14px; display: grid; gap: 8px; }
+
+/* Плавающая кнопка: когда основная ушла с экрана */
+.float { position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); z-index: 20; max-width: 520px; margin: 0 auto;
+  box-shadow: 0 10px 30px rgba(241,70,53,.35); transform: translateY(140%); transition: transform .35s var(--spring); }
+.float.show { transform: none; }
+
+/* Шторка имени перед первым переходом в Kaspi, как в шаблонах лендингов Gato */
+.ns { position: fixed; top: 0; left: 0; right: 0; height: 100%; z-index: 40; }
+.ns-back { position: absolute; inset: 0; background: rgba(42,18,22,.45); }
+.ns-panel { position: absolute; left: 0; right: 0; bottom: 0; display: grid; gap: 12px; max-width: 480px; margin: 0 auto;
+  padding: 20px max(16px, env(safe-area-inset-right, 0px)) calc(16px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+  background: var(--paper); border-radius: 24px 24px 0 0; box-shadow: 0 -8px 32px rgba(42,18,22,.15); }
+.ns-title { font: 700 24px/1.1 var(--f-display); }
+.ns-input { display: block; width: 100%; min-height: 52px; padding: 12px 16px; border: 1.5px solid var(--line); border-radius: var(--r-ctl); background: var(--paper); font: 400 17px/1.3 var(--f-body); color: var(--ink); }
+.ns-input:focus { outline: none; border-color: var(--brand); }
+.ns-foot { display: flex; align-items: flex-start; gap: 16px; }
+.ns-skip { flex: none; padding: 4px 0; border: 0; background: none; color: var(--muted); font: 400 14px/18px var(--f-body); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.ns-note { padding-top: 4px; color: var(--muted); font-size: 13px; line-height: 17px; }
+
+/* Появление: шапка, фото, цена — по очереди, с лёгкой пружиной */
+.in { opacity: 0; transform: translateY(18px); animation: rise .7s var(--spring) forwards; }
+.in.d1 { animation-delay: .06s; } .in.d2 { animation-delay: .12s; } .in.d3 { animation-delay: .2s; } .in.d4 { animation-delay: .28s; }
+@keyframes rise { to { opacity: 1; transform: none; } }
+.swap { animation: swap .45s ease both; }
+@keyframes swap { from { opacity: 0; transform: scale(.985); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .in { transform: none; animation: fade .3s ease forwards; } .swap { animation: fade .2s ease both; }
+  .float { transition: opacity .2s ease; transform: none; opacity: 0; pointer-events: none; } .float.show { opacity: 1; pointer-events: auto; }
+  @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+}
+
+@media (min-width: 720px) {
+  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+}
+@media (min-width: 960px) {
+  .top { padding: 28px 0 120px; }
+  .top h1 { font-size: 52px; max-width: 20ch; }
+  .top .specs { max-width: 60ch; font-size: 17px; }
+  .hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 24px; margin-top: -88px; max-width: 980px; margin-left: auto; margin-right: auto; }
+  .buy { padding: 28px; gap: 18px; position: sticky; top: 24px; }
+  .price { font-size: 40px; }
+  .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .float { display: none; }
+  footer { padding-bottom: 48px; }
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo in" href="./">BALZHAN GOLD<small>украшения Dani</small></a>
+    <h1 class="in d1" id="h1">Кольцо «Клевер»</h1>
+    <p class="specs in d2" id="specs">золото 585 · размер 18 · 2,27 г · без вставок · Турция</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero" aria-label="Изделие">
+    <div class="ph in d3">
+      <div class="gal" id="gal"><img src="img/180193361-0.webp" width="1000" height="986" alt="Кольцо «Клевер»" fetchpriority="high"><img src="img/180193361-1.webp" width="1000" height="972" alt="Кольцо «Клевер»" loading="lazy"></div>
+      <div class="dots" id="dots"><i class="on"></i><i></i></div>
+    </div>
+    <div class="buy in d4">
+      <div class="price-row"><span class="price" id="price">143 010 ₸</span><span class="tag">Рассрочка Kaspi</span></div>
+      <a class="btn btn-kaspi" id="buyBtn" data-track="kaspi" data-product-id="180193361" data-price="143010" href="https://kaspi.kz/shop/p/kol-tso-dani-nv-kls-bl-838-razmer-18-ves-2-27-g-zoloto-bez-vstavok-180193361/?m=30283716">Купить в Kaspi</a>
+      <div class="perks">
+        <div class="perk"><span class="ico gold"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.75 5.84 6.4.78-4.72 4.4 1.22 6.33L12 17.03l-5.65 3.12 1.22-6.33L2.85 9.42l6.4-.78z"/></svg></span><span><b>4,9 из 5</b> — 1 274 отзыва о магазине на Kaspi</span></div>
+        <div class="perk"><span class="ico rose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8S10.5 3 7.5 4.2C5.6 5 7 8 12 8zm0 0s1.5-5 4.5-3.8C18.4 5 17 8 12 8z"/></svg></span><span>Подарочная упаковка и подарок к каждому заказу</span></div>
+        <div class="perk"><span class="ico brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg></span><span>Доставка по всему Казахстану</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="more" aria-label="Ещё украшения">
+    <h2>Ещё украшения</h2>
+    <p class="sub">Золото 585, все — в магазине BALZHAN GOLD на Kaspi</p>
+    <div class="chips" role="group" aria-label="Вид изделия"><button type="button" data-cat="all" aria-pressed="true">Все</button><button type="button" data-cat="ring" aria-pressed="false">Кольца</button><button type="button" data-cat="earrings" aria-pressed="false">Серьги</button><button type="button" data-cat="chain" aria-pressed="false">Цепи и подвески</button><button type="button" data-cat="bracelet" aria-pressed="false">Браслеты</button><button type="button" data-cat="set" aria-pressed="false">Комплекты</button></div>
+    <div class="grid" id="grid"><a class="card" href="?p=180193361" data-id="180193361" data-cat="ring" hidden><span class="card-ph"><img src="img/180193361-0.webp" width="1000" height="986" alt="Кольцо «Клевер»" loading="lazy"></span><span class="card-name">Кольцо «Клевер»</span><span class="card-spec">размер 18 · 2,27 г</span><span class="card-price">143 010 ₸</span></a><a class="card" href="?p=181884869" data-id="181884869" data-cat="set"><span class="card-ph"><img src="img/181884869-0.webp" width="1000" height="1007" alt="Комплект «Клевер»: кольцо и серьги" loading="lazy"></span><span class="card-name">Комплект «Клевер»: кольцо и серьги</span><span class="card-spec">кольцо 19 · 5,68 г</span><span class="card-price">357 840 ₸</span></a><a class="card" href="?p=181213272" data-id="181213272" data-cat="chain"><span class="card-ph"><img src="img/181213272-0.webp" width="937" height="1250" alt="Цепь с подвеской-клевером" loading="lazy"></span><span class="card-name">Цепь с подвеской-клевером</span><span class="card-spec">50 см · 4,82 г</span><span class="card-price">351 860 ₸</span></a><a class="card" href="?p=180506287" data-id="180506287" data-cat="earrings"><span class="card-ph"><img src="img/180506287-0.webp" width="943" height="1250" alt="Серьги с фианитами" loading="lazy"></span><span class="card-name">Серьги с фианитами</span><span class="card-spec">4,87 г · фианит</span><span class="card-price">306 810 ₸</span></a><a class="card" href="?p=180967909" data-id="180967909" data-cat="bracelet"><span class="card-ph"><img src="img/180967909-0.webp" width="937" height="1250" alt="Браслет-обод" loading="lazy"></span><span class="card-name">Браслет-обод</span><span class="card-spec">18 см · 5,43 г</span><span class="card-price">342 090 ₸</span></a><a class="card" href="?p=180906089" data-id="180906089" data-cat="chain"><span class="card-ph"><img src="img/180906089-0.webp" width="1000" height="989" alt="Подвеска «Дерево» с фианитами" loading="lazy"></span><span class="card-name">Подвеска «Дерево» с фианитами</span><span class="card-spec">3,19 г · фианит</span><span class="card-price">220 110 ₸</span></a><a class="card" href="?p=182727040" data-id="182727040" data-cat="bracelet"><span class="card-ph"><img src="img/182727040-0.webp" width="937" height="1250" alt="Браслет бисмарк" loading="lazy"></span><span class="card-name">Браслет бисмарк</span><span class="card-spec">20 см · 8,32 г</span><span class="card-price">507 520 ₸</span></a><a class="card" href="?p=181965602" data-id="181965602" data-cat="set"><span class="card-ph"><img src="img/181965602-0.webp" width="937" height="1250" alt="Комплект с фианитами: кольцо и серьги" loading="lazy"></span><span class="card-name">Комплект с фианитами: кольцо и серьги</span><span class="card-spec">кольцо 19,5 · 8,91 г</span><span class="card-price">561 330 ₸</span></a><a class="card" href="?p=180351271" data-id="180351271" data-cat="ring"><span class="card-ph"><img src="img/180351271-0.webp" width="958" height="1250" alt="Кольцо с фианитами" loading="lazy"></span><span class="card-name">Кольцо с фианитами</span><span class="card-spec">размер 18,5 · 2,14 г</span><span class="card-price">134 820 ₸</span></a><a class="card" href="?p=181379701" data-id="181379701" data-cat="chain"><span class="card-ph"><img src="img/181379701-0.webp" width="937" height="1250" alt="Цепь бисмарк" loading="lazy"></span><span class="card-name">Цепь бисмарк</span><span class="card-spec">55 см · 4,66 г</span><span class="card-price">335 520 ₸</span></a><a class="card" href="?p=180191595" data-id="180191595" data-cat="ring"><span class="card-ph"><img src="img/180191595-0.webp" width="937" height="1250" alt="Печатка с фианитами" loading="lazy"></span><span class="card-name">Печатка с фианитами</span><span class="card-spec">размер 21 · 2,25 г</span><span class="card-price">141 750 ₸</span></a><a class="card" href="?p=180914401" data-id="180914401" data-cat="bracelet"><span class="card-ph"><img src="img/180914401-0.webp" width="950" height="1250" alt="Браслет бисмарк" loading="lazy"></span><span class="card-name">Браслет бисмарк</span><span class="card-spec">19 см · 2,44 г</span><span class="card-price">175 680 ₸</span></a></div>
+  </section>
+
+  <footer>
+    <p>Продавец — магазин BALZHAN GOLD на Kaspi.kz</p>
+    <p><a href="https://gato.kz/privacy">Политика конфиденциальности</a></p>
+  </footer>
+</main>
+<a class="btn btn-kaspi float" id="float" data-track="kaspi" data-product-id="180193361" data-price="143010" href="https://kaspi.kz/shop/p/kol-tso-dani-nv-kls-bl-838-razmer-18-ves-2-27-g-zoloto-bez-vstavok-180193361/?m=30283716">Купить в Kaspi · <span id="floatPrice">143 010 ₸</span></a>
+<!-- Трекер Gato: вписать GATO_SRC в src/build.py, когда будет кабинет Нуртаса. -->
+
+<script>
+const PRODUCTS = [{"id": "180193361", "cat": "ring", "name": "Кольцо «Клевер»", "specs": ["золото 585", "размер 18", "2,27 г", "без вставок", "Турция"], "price": 143010, "url": "https://kaspi.kz/shop/p/kol-tso-dani-nv-kls-bl-838-razmer-18-ves-2-27-g-zoloto-bez-vstavok-180193361/?m=30283716", "imgs": [{"src": "img/180193361-0.webp", "w": 1000, "h": 986}, {"src": "img/180193361-1.webp", "w": 1000, "h": 972}]}, {"id": "181884869", "cat": "set", "name": "Комплект «Клевер»: кольцо и серьги", "specs": ["золото 585", "кольцо 19", "5,68 г", "без вставок", "Турция"], "price": 357840, "url": "https://kaspi.kz/shop/p/dani-nv-kmp-bl-203-ves-5-68-g-zoloto-bez-vstavok-181884869/?m=30283716", "imgs": [{"src": "img/181884869-0.webp", "w": 1000, "h": 1007}, {"src": "img/181884869-1.webp", "w": 1000, "h": 985}]}, {"id": "181213272", "cat": "chain", "name": "Цепь с подвеской-клевером", "specs": ["золото 585", "50 см", "4,82 г", "Турция"], "price": 351860, "url": "https://kaspi.kz/shop/p/dani-nv-sep-kln-bl-1017-dlina-50-sm-ves-4-82-g-zoloto-pletenie-kolos-181213272/?m=30283716", "imgs": [{"src": "img/181213272-0.webp", "w": 937, "h": 1250}]}, {"id": "180506287", "cat": "earrings", "name": "Серьги с фианитами", "specs": ["золото 585", "4,87 г", "фианит", "Турция"], "price": 306810, "url": "https://kaspi.kz/shop/p/ser-gi-dani-nv-srg-bl-314-ves-4-87-g-zoloto-fianit-180506287/?m=30283716", "imgs": [{"src": "img/180506287-0.webp", "w": 943, "h": 1250}]}, {"id": "180967909", "cat": "bracelet", "name": "Браслет-обод", "specs": ["золото 585", "18 см", "5,43 г", "Турция"], "price": 342090, "url": "https://kaspi.kz/shop/p/dani-nv-br-bl-1557-dlina-18-sm-ves-5-43-g-zoloto-pletenie-obod-180967909/?m=30283716", "imgs": [{"src": "img/180967909-0.webp", "w": 937, "h": 1250}, {"src": "img/180967909-1.webp", "w": 937, "h": 1250}]}, {"id": "180906089", "cat": "chain", "name": "Подвеска «Дерево» с фианитами", "specs": ["золото 585", "3,19 г", "фианит", "Россия"], "price": 220110, "url": "https://kaspi.kz/shop/p/podveska-dani-nv-kln-bl-076-ves-3-19-g-zoloto-fianit-180906089/?m=30283716", "imgs": [{"src": "img/180906089-0.webp", "w": 1000, "h": 989}]}, {"id": "182727040", "cat": "bracelet", "name": "Браслет бисмарк", "specs": ["золото 585", "20 см", "8,32 г", "Россия"], "price": 507520, "url": "https://kaspi.kz/shop/p/dani-nv-krb-br-bl-118-dlina-20-sm-ves-8-32-g-zoloto-pletenie-bismark-182727040/?m=30283716", "imgs": [{"src": "img/182727040-0.webp", "w": 937, "h": 1250}]}, {"id": "181965602", "cat": "set", "name": "Комплект с фианитами: кольцо и серьги", "specs": ["золото 585", "кольцо 19,5", "8,91 г", "фианит", "Турция"], "price": 561330, "url": "https://kaspi.kz/shop/p/dani-nv-kmp-bl-1423-ves-8-91-g-zoloto-fianit-181965602/?m=30283716", "imgs": [{"src": "img/181965602-0.webp", "w": 937, "h": 1250}]}, {"id": "180351271", "cat": "ring", "name": "Кольцо с фианитами", "specs": ["золото 585", "размер 18,5", "2,14 г", "фианит", "Турция"], "price": 134820, "url": "https://kaspi.kz/shop/p/kol-tso-dani-nv-kls-bl-1705-razmer-18-5-ves-2-14-g-zoloto-fianit-180351271/?m=30283716", "imgs": [{"src": "img/180351271-0.webp", "w": 958, "h": 1250}]}, {"id": "181379701", "cat": "chain", "name": "Цепь бисмарк", "specs": ["золото 585", "55 см", "4,66 г", "Россия"], "price": 335520, "url": "https://kaspi.kz/shop/p/dani-nv-sep-bl-239-dlina-55-sm-ves-4-66-g-zoloto-pletenie-bismark-181379701/?m=30283716", "imgs": [{"src": "img/181379701-0.webp", "w": 937, "h": 1250}]}, {"id": "180191595", "cat": "ring", "name": "Печатка с фианитами", "specs": ["золото 585", "размер 21", "2,25 г", "фианит", "Россия"], "price": 141750, "url": "https://kaspi.kz/shop/p/pechatka-dani-nv-kls-bl-635-razmer-21-ves-2-25-g-zoloto-fianit-180191595/?m=30283716", "imgs": [{"src": "img/180191595-0.webp", "w": 937, "h": 1250}]}, {"id": "180914401", "cat": "bracelet", "name": "Браслет бисмарк", "specs": ["золото 585", "19 см", "2,44 г", "Россия"], "price": 175680, "url": "https://kaspi.kz/shop/p/dani-nv-br-bl-282-dlina-19-sm-ves-2-44-g-zoloto-pletenie-bismark-180914401/?m=30283716", "imgs": [{"src": "img/180914401-0.webp", "w": 950, "h": 1250}]}];
+const $ = s => document.querySelector(s);
+const money = v => v.toLocaleString("ru-RU").replace(/ |\s/g, " ") + " ₸";
+const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const fire = (...a) => { if (typeof fbq === "function") fbq(...a); };
+
+// utm из рекламы — дальше в ссылку Kaspi, как на эталонном лендинге Gato
+const UTM = (() => {
+  const keys = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
+  let u = {};
+  try {
+    const p = new URLSearchParams(location.search);
+    keys.forEach(k => { if (p.get(k)) u[k] = p.get(k); });
+    if (Object.keys(u).length) sessionStorage.setItem("bg_utm", JSON.stringify(u));
+    else u = JSON.parse(sessionStorage.getItem("bg_utm") || "{}");
+  } catch (e) {}
+  return u;
+})();
+const kaspiUrl = p => { const u = new URL(p.url); Object.entries(UTM).forEach(([k, v]) => u.searchParams.set(k, v)); return u.toString(); };
+
+let cur = null;
+function show(id, opts = {}) {
+  const p = PRODUCTS.find(x => x.id === id) || PRODUCTS[0];
+  cur = p;
+  $("#h1").textContent = p.name;
+  $("#specs").textContent = p.specs.join(" · ");
+  $("#price").textContent = money(p.price);
+  $("#floatPrice").textContent = money(p.price);
+  ["#buyBtn", "#float"].forEach(s => { const a = $(s); a.href = kaspiUrl(p); a.dataset.productId = p.id; a.dataset.price = p.price; });
+  const gal = $("#gal");
+  gal.innerHTML = p.imgs.map((i, k) => `<img src="${i.src}" width="${i.w}" height="${i.h}" alt="${esc(p.name)}"${k ? ' loading="lazy"' : ""}>`).join("");
+  gal.scrollLeft = 0;
+  $("#dots").innerHTML = p.imgs.length > 1 ? p.imgs.map((_, k) => `<i${k ? "" : ' class="on"'}></i>`).join("") : "";
+  document.querySelectorAll(".card").forEach(c => { c.hidden = c.dataset.id === p.id || !inCat(c); });
+  if (opts.animate) { [".ph", "#h1", "#specs", ".buy"].forEach(s => { const e = $(s); e.classList.remove("in", "swap"); void e.offsetWidth; e.classList.add("swap"); }); }
+  if (opts.push) {
+    const q = new URLSearchParams(location.search); q.set("p", p.id);
+    try { history.replaceState(null, "", "?" + q.toString()); } catch (e) {}
+  }
+  fire("track", "ViewContent", { content_ids: [p.id], content_type: "product", value: p.price, currency: "KZT" });
+}
+
+// Фильтр по виду изделия
+let cat = "all";
+const inCat = c => cat === "all" || c.dataset.cat === cat;
+document.querySelectorAll(".chips button").forEach(b => b.addEventListener("click", () => {
+  cat = b.dataset.cat;
+  document.querySelectorAll(".chips button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+  document.querySelectorAll(".card").forEach(c => { c.hidden = c.dataset.id === cur.id || !inCat(c); });
+}));
+
+// Карточка каталога → становится главной наверху
+$("#grid").addEventListener("click", e => {
+  const c = e.target.closest(".card");
+  if (!c || e.metaKey || e.ctrlKey) return;
+  e.preventDefault();
+  show(c.dataset.id, { animate: true, push: true });
+  window.scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+});
+
+// Точки галереи
+$("#gal").addEventListener("scroll", () => {
+  const g = $("#gal"), n = Math.round(g.scrollLeft / g.clientWidth);
+  document.querySelectorAll("#dots i").forEach((d, k) => d.classList.toggle("on", k === n));
+}, { passive: true });
+
+// Плавающая кнопка — когда основной не видно (в браузере Instagram экран ниже, и она бывает под краем сразу)
+if ("IntersectionObserver" in window) {
+  new IntersectionObserver(es => { $("#float").classList.toggle("show", !es[0].isIntersecting); }).observe($("#buyBtn"));
+}
+
+show(new URLSearchParams(location.search).get("p"));
+
+// Клик «Купить в Kaspi»: перед первым переходом — шторка «Как к вам обращаться?», как в шаблонах лендингов Gato.
+// Пиксель (InitiateCheckout) и Трекер получают клик, только когда человек правда уходит в Kaspi; event_id общий —
+// Gato отправит тот же id по CAPI, Meta склеит в одно событие. Переход — в той же вкладке (браузеры Instagram/Facebook).
+const NS = { title: "Как к вам обращаться?", placeholder: "Ваше имя", go: "Перейти в Kaspi", skip: "Без имени",
+  note: "Чтобы продавец обращался к вам по имени и сразу узнал ваш заказ. Никому не передаём." };
+const NAME_KEY = "gato_visitor_name", SKIP_KEY = "gato_name_skipped";
+const getKey = (st, k) => { try { return st.getItem(k); } catch (e) { return null; } };
+const putKey = (st, k, v) => { try { st.setItem(k, v); } catch (e) {} };
+let sheet = null, scrollTop = 0;
+function goKaspi(a, name, nav) {
+  const id = "evt_" + Date.now() + "_" + Math.random().toString(36).slice(2, 10);
+  a.setAttribute("data-event-id", id);
+  fire("track", "InitiateCheckout", { value: parseInt(a.dataset.price, 10) || undefined, currency: "KZT", content_ids: [a.dataset.productId], content_type: "product" }, { eventID: id });
+  if (window.kaspiTrack && window.kaspiTrack.click) window.kaspiTrack.click(a, name ? { visitor_name: name } : null);
+  if (nav) setTimeout(() => { location.href = a.href; }, 150);
+}
+function lockPage() { scrollTop = window.scrollY || 0; Object.assign(document.body.style, { position: "fixed", top: -scrollTop + "px", left: "0", right: "0" }); }
+function unlockPage() { Object.assign(document.body.style, { position: "", top: "", left: "", right: "" }); window.scrollTo({ top: scrollTop, behavior: "instant" }); }
+function closeSheet() { if (!sheet) return; sheet.off(); sheet.el.remove(); sheet = null; unlockPage(); }
+function openSheet(a) {
+  const el = document.createElement("div");
+  el.className = "ns";
+  el.innerHTML = `<div class="ns-back" data-close></div><form class="ns-panel" role="dialog" aria-modal="true" aria-labelledby="ns-t" novalidate><h2 class="ns-title" id="ns-t"></h2><input class="ns-input" name="name" type="text" autocomplete="given-name" autocapitalize="words" enterkeyhint="go" maxlength="60"><button class="btn btn-kaspi" type="submit"></button><div class="ns-foot"><button class="ns-skip" type="button" data-skip></button><p class="ns-note"></p></div></form>`;
+  const form = el.querySelector("form"), input = el.querySelector("input");
+  el.querySelector(".ns-title").textContent = NS.title;
+  input.placeholder = NS.placeholder; input.setAttribute("aria-label", NS.placeholder);
+  el.querySelector(".btn").textContent = NS.go;
+  el.querySelector(".ns-skip").textContent = NS.skip;
+  el.querySelector(".ns-note").textContent = NS.note;
+  lockPage(); document.body.appendChild(el);
+  const vv = window.visualViewport;
+  const place = () => { el.style.top = vv.offsetTop + "px"; el.style.height = vv.height + "px"; };
+  if (vv) { vv.addEventListener("resize", place); vv.addEventListener("scroll", place); place(); }
+  const key = e => { if (e.key === "Escape") closeSheet(); };
+  document.addEventListener("keydown", key);
+  sheet = { el, off: () => { if (vv) { vv.removeEventListener("resize", place); vv.removeEventListener("scroll", place); } document.removeEventListener("keydown", key); } };
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    const v = input.value.trim().replace(/\s+/g, " ").slice(0, 60);
+    if (v) putKey(localStorage, NAME_KEY, v); else putKey(sessionStorage, SKIP_KEY, "1");
+    closeSheet(); goKaspi(a, v || null, true);
+  });
+  el.querySelector("[data-skip]").addEventListener("click", () => { putKey(sessionStorage, SKIP_KEY, "1"); closeSheet(); goKaspi(a, null, true); });
+  el.querySelector("[data-close]").addEventListener("click", closeSheet);
+  input.focus();
+}
+window.addEventListener("click", e => {
+  const a = e.target.closest && e.target.closest("a[data-track]");
+  if (!a || a.dataset.track !== "kaspi") return;
+  e.stopPropagation();
+  if (sheet) { e.preventDefault(); return; }
+  const name = getKey(localStorage, NAME_KEY);
+  if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) { goKaspi(a, name, false); return; }
+  e.preventDefault();
+  if (name || getKey(sessionStorage, SKIP_KEY) === "1") { goKaspi(a, name, true); return; }
+  openSheet(a);
+}, true);
+</script>
+</body>
+</html>
